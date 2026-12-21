@@ -3,19 +3,16 @@ pluginManagement {
         google()
         mavenCentral()
         gradlePluginPortal()
-        jcenter()
-    }
-}
-dependencyResolutionManagement {
-    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
-    repositories {
-        google()
-        mavenCentral()
-        jcenter()
     }
 }
 
-rootProject.name = "FaceLiveness-MiniAiLiveV2.1"
-include ':app'
-include ':libfacesdk'
-include ':libfotoapparat'
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.PREFER_SETTINGS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.name = "Face-Liveness-Android"
+include ":app"

@@ -1,11 +1,34 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="purple_200">#FFBB86FC</color>
-    <color name="purple_500">#FF6200EE</color>
-    <color name="purple_700">#FF3700B3</color>
-    <color name="teal_200">#FF03DAC5</color>
-    <color name="teal_700">#FF018786</color>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
-    <color name="red">#FFFF0000</color>
+    <!-- Surfaces: deep navy, layered from darkest (background) to lightest (raised). -->
+    <color name="bg">#050E0D</color>
+    <color name="bg_top">#08201B</color>
+    <color name="surface">#0C1918</color>
+    <color name="surface_raised">#12241F</color>
+    <color name="stroke">#1E3A33</color>
+    <color name="stroke_soft">#16302A</color>
+
+    <!-- Brand -->
+    <color name="primary">#10C98F</color>
+    <color name="primary_dark">#0A9B6D</color>
+    <color name="on_primary">#04140F</color>
+    <color name="accent">#5EF2C1</color>
+    <color name="primary_tint">#1F10C98F</color>
+    <color name="accent_tint">#1F5EF2C1</color>
+
+    <!-- Text -->
+    <color name="text">#F2F5FF</color>
+    <color name="text_secondary">#93A1C1</color>
+    <color name="text_muted">#5E6B8A</color>
+
+    <!-- Status -->
+    <color name="success">#2DD58C</color>
+    <color name="success_tint">#262DD58C</color>
+    <color name="danger">#FF5A75</color>
+    <color name="danger_tint">#26FF5A75</color>
+    <color name="warning">#FFB547</color>
+    <color name="warning_tint">#26FFB547</color>
+
+    <color name="scrim">#99000000</color>
+    <color name="camera_dim">#B3050E0D</color>
 </resources>

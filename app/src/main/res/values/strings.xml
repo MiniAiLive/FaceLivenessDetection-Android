@@ -1,3 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">FaceLiveness-MiniAiLiveV2.1</string>
+    <string name="app_name">MiniAiLive Liveness</string>
+    <string name="brand_name">MiniAiLive</string>
+    <string name="brand_tagline">Liveness Detection</string>
+
+    <string name="hero_title">Real person, or not?</string>
+    <string name="hero_subtitle">A live camera check that stops photos, screens and masks in seconds.</string>
+    <string name="section_features">Features</string>
+    <string name="powered_by">Powered by MiniAiLive · v%1$s</string>
+
+    <string name="feature_identify">Face Recognition</string>
+    <string name="feature_identify_desc">Take a photo and find who it is</string>
+    <string name="feature_people">Enrolled People</string>
+    <string name="feature_people_desc">Add and manage your face gallery</string>
+    <string name="feature_attribute">Face Attributes</string>
+    <string name="feature_attribute_desc">Age, gender, emotion, pose and quality</string>
+    <string name="feature_liveness">Liveness Detection</string>
+    <string name="feature_liveness_desc">Live camera check against photo and screen spoofs</string>
+    <string name="feature_settings">Settings</string>
+    <string name="feature_settings_desc">Liveness score, frames per check and license</string>
+
+    <string name="status_starting">Starting</string>
+    <string name="status_ready">Ready</string>
+    <string name="status_unlicensed">Not licensed</string>
+    <string name="status_error">Engine error</string>
+
+    <string name="back">Back</string>
+    <string name="take_photo">Take photo</string>
+    <string name="gallery">Gallery</string>
+    <string name="analyzing">Analyzing…</string>
+    <string name="empty_photo_title">No photo yet</string>
+    <string name="empty_photo_body">Take a photo with the camera or pick one from your gallery.</string>
+    <string name="results">Results</string>
+    <string name="view_raw">View raw output</string>
+    <string name="hide_raw">Hide raw output</string>
+
+    <string name="camera_title">Take photo</string>
+    <string name="camera_hint">Center the face inside the frame</string>
+    <string name="retake">Retake</string>
+    <string name="use_photo">Use photo</string>
+    <string name="flip_camera">Switch camera</string>
+    <string name="close">Close</string>
+    <string name="shutter">Capture</string>
+    <string name="camera_permission_needed">Camera access is needed for this feature.</string>
+    <string name="camera_failed">Could not open the camera.</string>
+
+    <string name="liveness_title">Liveness check</string>
+    <string name="liveness_hint_find">Position your face inside the frame</string>
+    <string name="liveness_hint_closer">Move a little closer</string>
+    <string name="liveness_hint_farther">Move a little farther away</string>
+    <string name="liveness_hint_one">Only one face, please</string>
+    <string name="liveness_hint_center">Center your face in the frame</string>
+    <string name="liveness_hint_hold">Hold still…</string>
+    <string name="liveness_live">Live person</string>
+    <string name="liveness_spoof">Spoof detected</string>
+    <string name="try_again">Try again</string>
+    <string name="done">Done</string>
+
+    <string name="people_title">Enrolled People</string>
+    <string name="people_empty_title">Your gallery is empty</string>
+    <string name="people_empty_body">Enroll a person so Face Recognition can find them.</string>
+    <string name="enroll_person">Enroll person</string>
+    <string name="enroll_title">Enroll a person</string>
+    <string name="enroll_body">Use a clear, front-facing photo with one face.</string>
+    <string name="enroll_name">Full name</string>
+    <string name="enroll_name_required">Enter a name first</string>
+    <string name="remove">Remove</string>
+    <string name="remove_all">Remove all</string>
+    <string name="remove_person_confirm">Remove %1$s from the gallery?</string>
+    <string name="remove_all_confirm">Remove every enrolled person from the gallery?</string>
+    <string name="cancel">Cancel</string>
+    <string name="enrolled">%1$s enrolled</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="section_recognition">Recognition</string>
+    <string name="section_liveness">Liveness</string>
+    <string name="section_license">License</string>
+    <string name="match_score">Match score</string>
+    <string name="match_score_desc">Two faces count as the same person when their similarity is at or above this value. Higher is stricter.</string>
+    <string name="liveness_score">Liveness score</string>
+    <string name="liveness_score_desc">A face counts as live when its liveness score is at or above this value. Higher rejects more spoofs.</string>
+    <string name="liveness_frames">Frames per check</string>
+    <string name="liveness_frames_desc">How many camera frames are averaged before a liveness verdict.</string>
+    <string name="default_value">Default %1$s</string>
+    <string name="reset">Reset</string>
+    <string name="score_range_error">Enter a value from %1$s to %2$s</string>
+    <string name="license_status">Status</string>
+    <string name="device_code">Device code</string>
+    <string name="copy">Copy</string>
+    <string name="copied">Copied</string>
+    <string name="saved">Saved</string>
 </resources>
